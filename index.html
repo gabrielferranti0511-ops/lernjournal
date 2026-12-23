@@ -342,8 +342,8 @@ footer{border-top:2px solid var(--rule-strong);padding-block:18px 40px;display:f
 <script>
 /* ===== Einstellungen: nach der Einrichtung von Supabase hier eintragen (siehe ANLEITUNG.md) ===== */
 const CONFIG = {
-  url: "https://rsjbfzhygbpgbchzjsxs.supabase.co",
-  key: "sb_publishable_WdmAI3AAL0vexz2_A_Jl0w_M0yZHs7a"
+  url: "https://nxfgnqwjkorvvijcudmf.supabase.co",
+  key: "sb_publishable_SUBYMKB6HJv-2mqD2NybAA_CGW_MI07"
 };
 
 const ONLINE = !!(CONFIG.url && CONFIG.key);
@@ -839,7 +839,7 @@ async function enter(role,pw){
   $("eyebrow").textContent=role==="me"?"Verwaltung":"Ansicht Berufsbildner · nur lesen, Bemerkungen möglich";
   $("addweek").hidden=role!=="me"; $("newby").hidden=role!=="me";
   $("noteintro").textContent=role==="me"?"Du kannst Bemerkungen hinzufügen, ändern und entfernen. Wähle, ob sie vom Berufsbildner oder von dir sind.":"Freiwillig. Deine Bemerkung bleibt unter dem Journal stehen. Du kannst sie später noch ändern.";
-  $("stand").textContent="Stand "+new Date(1798013884839).toLocaleDateString("de-CH");
+  $("stand").textContent="Stand "+new Date(1798015028002).toLocaleDateString("de-CH");
   await load();
   state.stamp=state.items.map(x=>0);
   facts(); buildBars(); buildIndex(); drawBanner(); drawRemind();
